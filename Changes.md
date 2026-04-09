@@ -47,3 +47,7 @@ This redesign supports the product goal more effectively than quotes:
 - Reduces distraction by removing frequent quote refresh behavior.
 
 Overall, the sidebar now contributes directly to task management outcomes and makes the dashboard more useful for productivity-focused users.
+
+## Submission
+
+Repository: [Challenge-1-module-3](https://github.com/rsaisachidhanandam-stack/Challenge-1-module-3)
